@@ -1,0 +1,31 @@
+export const juniorWords = {
+  "家庭与日常": [
+    {
+      word: "family",
+      phonetic: "/ˈfæməli/",
+      type: "NOUN",
+      meaning: "家庭",
+      example: "I love spending time with my family.",
+      translation: "我喜欢和家人在一起。"
+    },
+    {
+      word: "parent",
+      phonetic: "/ˈpeərənt/",
+      type: "NOUN",
+      meaning: "父母",
+      example: "My parents support me a lot.",
+      translation: "我的父母非常支持我。"
+    }
+  ],
+
+  "校园学习": [
+    {
+      word: "student",
+      phonetic: "/ˈstjuːdənt/",
+      type: "NOUN",
+      meaning: "学生",
+      example: "Every student has a school ID card.",
+      translation: "每位学生都有学生证。"
+    }
+  ]
+}
