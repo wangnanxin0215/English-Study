@@ -62,7 +62,16 @@ interface ConversationMessage {
 }  
 
 import { juniorWords } from '../data/junior'
-
+'L1 家庭与日常起居': [
+  {
+    word: 'family',
+    phonetic: '/ˈfæməli/',
+    type: 'NOUN',
+    meaning: '家庭',
+    example: 'I love my family.',
+    translation: '我爱我的家庭。',
+  },
+],
 const vocabularyByScene = juniorWords
 /** 当前选中的单词回调参数，用于让其他模块与词汇卡联动。 */  
 interface ActiveWordPayload {  
