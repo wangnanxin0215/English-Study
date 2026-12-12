@@ -963,9 +963,9 @@ function WelcomeSection() {
         <p className="mb-2 text-[11px] font-bold uppercase tracking-[.19em] text-[#8c987e]">  
           TUESDAY, DECEMBER 9  
         </p>  
-        <h1 className="text-[27px] font-semibold tracking-[-.04em] text-[#23352e] sm:text-[34px]">  
-          早上好，Lynn <span className="text-[#d3a85b]">☀</span>  
-        </h1>  
+       <h1 className="text-[27px] font-semibold tracking-[-.04em] text-red-600 sm:text-[34px]">
+  🚀 Fluently Junior TEST
+</h1>
         <p className="mt-1.5 text-sm text-[#81837b]">每天一点进步，让流利成为习惯。</p>  
       </div>  
       <div className="flex items-center gap-3 rounded-2xl border border-[#ecebe5] bg-white px-4 py-3 sm:min-w-[215px]">  
