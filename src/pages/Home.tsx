@@ -1,3 +1,12 @@
+import { useEffect, useRef, useState } from 'react'
+
+import {
+  ArrowDown,
+  ...
+} from 'lucide-react'
+
+let speechVoice = 'us'
+let speechRate = 1.0
 /**  
  * 雅思词汇与口语练习首页，提供词汇复习、场景对话和语音练习入口。  
  *  
