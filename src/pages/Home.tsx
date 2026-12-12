@@ -72,7 +72,7 @@ import { juniorWords } from '../data/junior'
     translation: '我爱我的家庭。',
   },
 ],
-const vocabularyByScene = juniorWords
+const vocabularyByScene = {}
 /** 当前选中的单词回调参数，用于让其他模块与词汇卡联动。 */  
 interface ActiveWordPayload {  
   /** 当前选中的单词对象。 */  
