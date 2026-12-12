@@ -1,5 +1,15 @@
-export const juniorWords = {
-  "家庭与日常": [
+export type Word = {
+  word: string
+  phonetic: string
+  type: string
+  meaning: string
+  example: string
+  translation: string
+}
+
+export const juniorWords: Record<string, Word[]> = {
+
+  "L1 家庭与日常起居": [
     {
       word: "family",
       phonetic: "/ˈfæməli/",
@@ -13,19 +23,284 @@ export const juniorWords = {
       phonetic: "/ˈpeərənt/",
       type: "NOUN",
       meaning: "父母",
-      example: "My parents support me a lot.",
-      translation: "我的父母非常支持我。"
+      example: "My parents support me in everything.",
+      translation: "我的父母在任何事情上都支持我。"
+    },
+    {
+      word: "grandparent",
+      phonetic: "/ˈɡrænpeərənt/",
+      type: "NOUN",
+      meaning: "祖父母",
+      example: "My grandparents live in the countryside.",
+      translation: "我的祖父母住在乡村。"
+    },
+    {
+      word: "bedroom",
+      phonetic: "/ˈbedruːm/",
+      type: "NOUN",
+      meaning: "卧室",
+      example: "My bedroom is clean and comfortable.",
+      translation: "我的卧室干净舒适。"
+    },
+    {
+      word: "kitchen",
+      phonetic: "/ˈkɪtʃɪn/",
+      type: "NOUN",
+      meaning: "厨房",
+      example: "My mother is cooking in the kitchen.",
+      translation: "妈妈正在厨房做饭。"
+    },
+    {
+      word: "housework",
+      phonetic: "/ˈhaʊswɜːk/",
+      type: "NOUN",
+      meaning: "家务",
+      example: "I help my parents do housework.",
+      translation: "我帮助父母做家务。"
+    },
+    {
+      word: "breakfast",
+      phonetic: "/ˈbrekfəst/",
+      type: "NOUN",
+      meaning: "早餐",
+      example: "I usually have milk and bread for breakfast.",
+      translation: "我早餐通常吃牛奶和面包。"
+    },
+    {
+      word: "weekend",
+      phonetic: "/ˌwiːkˈend/",
+      type: "NOUN",
+      meaning: "周末",
+      example: "We often visit grandparents at the weekend.",
+      translation: "周末我们经常去看祖父母。"
     }
   ],
 
-  "校园学习": [
+  "L2 饮食、餐饮与购物": [
     {
-      word: "student",
-      phonetic: "/ˈstjuːdənt/",
+      word: "food",
+      phonetic: "/fuːd/",
       type: "NOUN",
-      meaning: "学生",
-      example: "Every student has a school ID card.",
-      translation: "每位学生都有学生证。"
+      meaning: "食物",
+      example: "Healthy food is good for us.",
+      translation: "健康食物对我们有益。"
+    },
+    {
+      word: "restaurant",
+      phonetic: "/ˈrestrɒnt/",
+      type: "NOUN",
+      meaning: "餐厅",
+      example: "We had dinner in a small restaurant.",
+      translation: "我们在一家小餐馆吃晚饭。"
+    },
+    {
+      word: "menu",
+      phonetic: "/ˈmenjuː/",
+      type: "NOUN",
+      meaning: "菜单",
+      example: "Please look at the menu before ordering.",
+      translation: "点餐前请看菜单。"
+    },
+    {
+      word: "juice",
+      phonetic: "/dʒuːs/",
+      type: "NOUN",
+      meaning: "果汁",
+      example: "Would you like some orange juice?",
+      translation: "你想来点橙汁吗？"
+    },
+    {
+      word: "vegetable",
+      phonetic: "/ˈvedʒtəbl/",
+      type: "NOUN",
+      meaning: "蔬菜",
+      example: "Children should eat more vegetables.",
+      translation: "孩子们应该多吃蔬菜。"
+    },
+    {
+      word: "supermarket",
+      phonetic: "/ˈsuːpəmɑːkɪt/",
+      type: "NOUN",
+      meaning: "超市",
+      example: "My mother buys food in the supermarket.",
+      translation: "妈妈在超市买食物。"
+    },
+    {
+      word: "price",
+      phonetic: "/praɪs/",
+      type: "NOUN",
+      meaning: "价格",
+      example: "The price of this coat is reasonable.",
+      translation: "这件外套价格合理。"
+    },
+    {
+      word: "customer",
+      phonetic: "/ˈkʌstəmə/",
+      type: "NOUN",
+      meaning: "顾客",
+      example: "The customer paid for the goods.",
+      translation: "顾客为商品付款。"
+    }
+  ],
+
+  "L3 衣着、外貌与个人物品": [
+    {
+      word: "shirt",
+      phonetic: "/ʃɜːt/",
+      type: "NOUN",
+      meaning: "衬衫",
+      example: "He is wearing a white shirt.",
+      translation: "他穿着一件白衬衫。"
+    },
+    {
+      word: "jacket",
+      phonetic: "/ˈdʒækɪt/",
+      type: "NOUN",
+      meaning: "夹克",
+      example: "I bought a new jacket yesterday.",
+      translation: "我昨天买了一件新夹克。"
+    },
+    {
+      word: "trousers",
+      phonetic: "/ˈtraʊzəz/",
+      type: "NOUN",
+      meaning: "长裤",
+      example: "These trousers fit me well.",
+      translation: "这条裤子很合身。"
+    },
+    {
+      word: "shoe",
+      phonetic: "/ʃuː/",
+      type: "NOUN",
+      meaning: "鞋",
+      example: "My shoes are under the bed.",
+      translation: "我的鞋子在床底下。"
+    },
+    {
+      word: "bag",
+      phonetic: "/bæɡ/",
+      type: "NOUN",
+      meaning: "包",
+      example: "She carries her books in a school bag.",
+      translation: "她用书包装书。"
+    },
+    {
+      word: "beautiful",
+      phonetic: "/ˈbjuːtɪfl/",
+      type: "ADJ",
+      meaning: "美丽的",
+      example: "The flowers are very beautiful.",
+      translation: "这些花很漂亮。"
+    }
+  ],
+
+  "L4 交通出行与旅游": [
+    {
+      word: "bus",
+      phonetic: "/bʌs/",
+      type: "NOUN",
+      meaning: "公共汽车",
+      example: "I go to school by bus every day.",
+      translation: "我每天坐公交车上学。"
+    },
+    {
+      word: "train",
+      phonetic: "/treɪn/",
+      type: "NOUN",
+      meaning: "火车",
+      example: "The train arrives at nine o'clock.",
+      translation: "火车九点到站。"
+    },
+    {
+      word: "station",
+      phonetic: "/ˈsteɪʃn/",
+      type: "NOUN",
+      meaning: "车站",
+      example: "The station is not far from here.",
+      translation: "车站离这里不远。"
+    },
+    {
+      word: "ticket",
+      phonetic: "/ˈtɪkɪt/",
+      type: "NOUN",
+      meaning: "票",
+      example: "Please show me your ticket.",
+      translation: "请出示你的车票。"
+    },
+    {
+      word: "airport",
+      phonetic: "/ˈeəpɔːt/",
+      type: "NOUN",
+      meaning: "机场",
+      example: "We arrived at the airport early.",
+      translation: "我们很早就到了机场。"
+    },
+    {
+      word: "travel",
+      phonetic: "/ˈtrævl/",
+      type: "VERB",
+      meaning: "旅行",
+      example: "Many students travel during holidays.",
+      translation: "许多学生在假期旅行。"
+    }
+  ],
+
+  "L5 健康、医疗与身体": [
+    {
+      word: "health",
+      phonetic: "/helθ/",
+      type: "NOUN",
+      meaning: "健康",
+      example: "Good eating habits are important for health.",
+      translation: "良好的饮食习惯对健康很重要。"
+    },
+    {
+      word: "doctor",
+      phonetic: "/ˈdɒktə/",
+      type: "NOUN",
+      meaning: "医生",
+      example: "The doctor gave me some advice.",
+      translation: "医生给了我一些建议。"
+    },
+    {
+      word: "hospital",
+      phonetic: "/ˈhɒspɪtl/",
+      type: "NOUN",
+      meaning: "医院",
+      example: "He works in a large hospital.",
+      translation: "他在一家大医院工作。"
+    },
+    {
+      word: "medicine",
+      phonetic: "/ˈmedsn/",
+      type: "NOUN",
+      meaning: "药",
+      example: "You should take the medicine twice a day.",
+      translation: "这药一天吃两次。"
+    },
+    {
+      word: "headache",
+      phonetic: "/ˈhedeɪk/",
+      type: "NOUN",
+      meaning: "头痛",
+      example: "I have a headache today.",
+      translation: "我今天头疼。"
+    },
+    {
+      word: "exercise",
+      phonetic: "/ˈeksəsaɪz/",
+      type: "NOUN / VERB",
+      meaning: "锻炼",
+      example: "Regular exercise keeps us healthy.",
+      translation: "规律锻炼让我们保持健康。"
+    },
+    {
+      word: "patient",
+      phonetic: "/ˈpeɪʃnt/",
+      type: "NOUN",
+      meaning: "病人",
+      example: "The patient is waiting for the doctor.",
+      translation: "病人正在等医生。"
     }
   ]
 }
