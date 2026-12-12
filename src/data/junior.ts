@@ -1,12 +1,3 @@
-export type Word = {
-  word: string
-  phonetic: string
-  type: string
-  meaning: string
-  example: string
-  translation: string
-}
-
 export const juniorWords = {
   "L1 家庭与日常起居": [
     {
