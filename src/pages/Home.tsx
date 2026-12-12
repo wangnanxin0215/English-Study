@@ -1878,7 +1878,15 @@ function ReviewNote() {
 }  
 
 /** 雅思学习工作台主页面。 */  
-export default function HomePage() {  
+export default function HomePage() {
+
+  const [activeWordPayload, setActiveWordPayload] =
+    useState<ActiveWordPayload | null>(null)
+
+  const [course, setCourse] =
+    useState<'junior' | 'senior' | 'ielts'>('junior')
+
+  return (
   const [activeWordPayload, setActiveWordPayload] = useState<ActiveWordPayload | null>(null)  
 
   return (  
@@ -1886,6 +1894,42 @@ export default function HomePage() {
       <TopBar />  
       <div className="mx-auto max-w-[1100px] px-5 pb-12 pt-8 sm:px-8 sm:pt-10">  
         <WelcomeSection />  
+        <div className="mb-6 flex flex-wrap gap-2">
+
+  <button
+    onClick={() => setCourse('junior')}
+    className={`rounded-xl px-4 py-2 text-sm font-semibold ${
+      course === 'junior'
+        ? 'bg-blue-600 text-white'
+        : 'bg-white border'
+    }`}
+  >
+    📘 初中英语
+  </button>
+
+  <button
+    onClick={() => setCourse('senior')}
+    className={`rounded-xl px-4 py-2 text-sm font-semibold ${
+      course === 'senior'
+        ? 'bg-green-600 text-white'
+        : 'bg-white border'
+    }`}
+  >
+    📗 高中英语
+  </button>
+
+  <button
+    onClick={() => setCourse('ielts')}
+    className={`rounded-xl px-4 py-2 text-sm font-semibold ${
+      course === 'ielts'
+        ? 'bg-purple-600 text-white'
+        : 'bg-white border'
+    }`}
+  >
+    📙 IELTS
+  </button>
+
+</div>
         <div className="grid items-start gap-5 lg:grid-cols-[1.55fr_1fr]">  
           <div className="space-y-5">  
             <VocabularyCard onWordChange={setActiveWordPayload} />  
