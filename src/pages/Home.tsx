@@ -17,6 +17,7 @@ let speechRate = 1.0
  * - 右侧进度与复习提示模块。  
  */  
 import { useEffect, useRef, useState } from 'react'
+import { juniorWords } from '../data/junior'
 
 let speechVoice = 'us'
 let speechRate = 1.0
@@ -1086,6 +1087,7 @@ function ReviewNote() {
 }  
 
 /** 雅思学习工作台主页面。 */  
+const vocabularyByScene = juniorWords
 export default function HomePage() {
 
   const [activeWordPayload, setActiveWordPayload] =
